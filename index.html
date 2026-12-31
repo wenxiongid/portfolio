@@ -18,7 +18,12 @@
     @media(prefers-color-scheme:dark){:root{--bg:#15221d;--surface:#1f2e27;--ink:#edf3ed;--muted:#b8c7bc;--line:#405148;--accent:#a9d2b7;--accent-faint:#30473b;--hero:#243c31}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
     @media print{@page{size:A4;margin:12mm}:root{--bg:#fff;--surface:#fff;--ink:#14251c;--muted:#4b5750;--line:#d9ddd5;--accent:#316852;--accent-faint:#e5eee8;--hero:#fff;--hero-ink:#192520;--gold:#316852}.wrap{width:100%}.topbar,.hero-link,.visual,.foot a,.hero:after{display:none}.hero{background:#fff;border:0;margin:0 0 12px;padding:0 0 12px;color:var(--ink);gap:15px;grid-template-columns:1fr 1fr}.hero h1{font-size:36px;margin:8px 0}.hero h2{font-size:21px;color:var(--ink);margin-bottom:7px}.hero p,.hero-stat span{color:var(--muted);margin-bottom:5px}.hero-stat{border-top:1px solid var(--line);padding:6px 0 0}.hero-stat strong{font-size:22px}.hero-stat span,.hero p{font-size:11px}.hero-side{gap:6px}.section-head{margin-bottom:8px;padding-bottom:7px}.section-head h2{font-size:21px}.eyebrow{font-size:10px;margin:0}.section-head p{display:none}.cards{gap:10px}.card{break-inside:avoid;border-radius:8px}.content{padding:12px}.content h3{font-size:16px;margin:3px 0 7px}.description,.key{font-size:10.5px}.key li{margin-bottom:3px}.tags{gap:3px;margin-bottom:8px}.tag{font-size:9px;padding:1px 4px}.skills-grid{gap:8px}.skill{padding:8px;border-radius:5px;break-inside:avoid}.skill span,.skill p,.history-row p,.early p{font-size:10px}.skill h3,.history-row h3,.early h3{font-size:13px;margin:4px 0}.history-row{padding:5px 0 7px;grid-template-columns:120px 1fr;gap:8px;break-inside:avoid}.history-row:before{top:12px}.date{font-size:10px}.early article{padding:6px 0;break-inside:avoid}.early{gap:6px}section{margin-bottom:13px}.foot{font-size:9px;padding:7px 0}.kicker,.no{font-size:10px}body{line-height:1.45}}
-  </style>
+  
+    .more-projects{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:18px;padding:17px 20px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}.more-projects p{margin:0;font-size:14px;color:var(--muted)}.more-projects a,.back-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:8px 15px;border-radius:99px;background:var(--accent-faint);color:var(--accent);font-size:14px;font-weight:700;white-space:nowrap}.more-projects a:hover,.back-link:hover{outline:1px solid var(--accent)}
+    .archive-hero{grid-template-columns:1fr;gap:12px;padding:40px 48px;margin-bottom:44px}.archive-hero h1{font-size:clamp(38px,5vw,64px);margin:16px 0 10px}.archive-hero p{margin:0 0 9px}.archive-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.archive-card{background:var(--surface);padding:24px;border:1px solid var(--line);border-radius:18px;display:flex;flex-direction:column;gap:12px}.archive-card h3{font-size:22px;line-height:1.4;letter-spacing:-.03em;margin:0}.archive-card p{font-size:14px;color:var(--muted);margin:0}.archive-card .tags{margin:0}.archive-card .key{margin:0}
+    @media(max-width:760px){.archive-hero{padding:28px;margin-bottom:32px}.archive-grid{grid-template-columns:1fr}.archive-card{padding:20px}.more-projects{align-items:flex-start;flex-direction:column}.archive-nav .back-link{display:inline-flex}}
+    @media print{.more-projects{display:none}.archive-grid{gap:10px}.archive-card{break-inside:avoid;padding:10px}.archive-card h3{font-size:16px}.archive-card p{font-size:10px}}
+</style>
 </head>
 <body>
   <div class="wrap">
@@ -64,6 +69,11 @@
             </div>
           </article>
         </div>
+        <div class="more-projects">
+          <p>探索早期互动游戏、电商营销及工程化技术实践。</p>
+          <a href="./projects.html">更多项目 <span aria-hidden="true">→</span></a>
+        </div>
+
       </section>
       <section id="skills">
         <div class="section-head"><div><div class="eyebrow">02 / Toolkit</div><h2>技术能力</h2></div></div>
@@ -80,15 +90,6 @@
           <div class="history-row"><div class="date">2012 — 2014</div><div><h3>广州图点计算机科技有限公司</h3><p>Web 前端工程师 · Web App、Hybrid App、PC 与移动 Web。</p></div></div>
           <div class="history-row"><div class="date">2009 — 2012</div><div><h3>广东女子职业技术学院</h3><p>网站开发 · CMS 模板、网站交互与维护。</p></div></div>
           <div class="history-row"><div class="date">本科</div><div><h3>华南理工大学</h3><p>信息工程系</p></div></div>
-        </div>
-      </section>
-      <section id="early">
-        <div class="section-head"><div><div class="eyebrow">04 / Earlier work</div><h2>早期项目与技术实践</h2></div></div>
-        <div class="early">
-          <article><h3>实时互动游戏</h3><p>Vue、Phaser.js、WebSocket，实现经营游戏、多人实时匹配、状态同步与动画。</p></article>
-          <article><h3>电商营销活动</h3><p>CSS 3D、requestAnimationFrame，实现手势翻页、透视街景与平滑循环滚动。</p></article>
-          <article><h3>团队工程化</h3><p>Node.js、Chrome 扩展、Gulp，实现 CMS 自动同步、资源处理与模块化工作流。</p></article>
-          <article><h3>图形及音频实验</h3><p>WebGL、GLSL、Matter.js、Web Audio API，探索实时物理渲染与精确音效交互。</p></article>
         </div>
       </section>
     </main>
